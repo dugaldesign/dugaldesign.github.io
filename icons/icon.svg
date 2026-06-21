@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <g transform="translate(256,256)" fill="none" stroke="white" stroke-width="24" stroke-linecap="round">
+    <!-- Mountain path -->
+    <path d="M-140,100 L-80,-20 L-20,40 L40,-60 L100,20 L160,-80 L200,100" stroke-width="20"/>
+    <!-- Sun -->
+    <circle cx="120" cy="-120" r="36" stroke-width="12" fill="rgba(255,255,255,0.3)"/>
+    <!-- Small path dots representing a journey -->
+    <circle cx="-80" cy="-20" r="8" fill="white" stroke="none"/>
+    <circle cx="40" cy="-60" r="8" fill="white" stroke="none"/>
+    <circle cx="160" cy="-80" r="8" fill="white" stroke="none"/>
+  </g>
+</svg>
